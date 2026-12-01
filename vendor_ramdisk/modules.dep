@@ -1,0 +1,298 @@
+rust_binder.ko:
+sdpm_clk.ko:
+debug-regulator.ko:
+qcom-pm8008-regulator.ko:
+si_core_module.ko: qseecom_proxy.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+pinctrl-yupik.ko: pinctrl-msm.ko qcom-scm.ko
+goodix_fp.ko:
+clk-dummy.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+hdmi_dlkm.ko: msm_ext_display.ko
+icc-clk.ko:
+qce50_dlkm.ko: sps_drv.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+gic_intr_routing.ko: qcom-scm.ko
+llcc_perfmon.ko:
+smp2p_sleepstate.ko: smem.ko
+qcom_ipc_logging.ko: minidump.ko debug_symbol.ko smem.ko
+tipc_diag.ko: tipc.ko
+qcom_dma_heaps.ko: deferred-free-helper.ko msm_dma_iommu_mapping.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+eud.ko: qcom-scm.ko
+qcom-dload-mode.ko: minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qcedev-mod_dlkm.ko: qce50_dlkm.ko sps_drv.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko mem_buf_dev.ko secure_buffer.ko smem.ko qcom-scm.ko
+nxp-nci.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+clk-scmi.ko:
+mbhc_dlkm.ko: fsa4480_i2c.ko qti-regmap-debugfs.ko
+cpu_hotplug.ko:
+qcom_aoss.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-reboot-reason.ko:
+gcc-sc7280.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti_thermal_vendor_hooks.ko:
+qcom_tsens.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+q6_notifier_dlkm.ko: q6_pdr_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+pinctrl_wcd_dlkm.ko:
+qcom-pdc.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+pm8941-pwrkey.ko:
+wsa883x_dlkm.ko: wcd_core_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko pinctrl-msm.ko qcom-scm.ko
+qcom-pm8008.ko:
+pmic-glink-debug.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+leds-qpnp-vibrator-ldo.ko:
+subsys_compat.ko:
+phy-qcom-ufs-qmp-v4-yupik.ko: phy-qcom-ufs.ko
+clk-qcom.ko: icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+usb_f_gsi.ko: dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+bam_dma.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qfprom-sys.ko:
+leds-qti-flash.ko: qti-battery-charger.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_cpucp.ko:
+thermal_config.ko:
+icc-debug.ko:
+qcom_iommu_debug.ko: qcom_iommu_util.ko secure_buffer.ko qcom-scm.ko
+qcom_ramdump.ko:
+platform_dlkm.ko: q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+proxy-consumer.ko:
+msm-vidc.ko: mdt_loader.ko llcc-qcom.ko socinfo.ko smem.ko qcom-scm.ko
+stm_p_ost.ko: stm_core.ko
+msm_ext_display.ko:
+qcom_q6v5_pas.ko: qcom_pil_info.ko qcom_q6v5.ko qcom_sysmon.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+cnss_prealloc.ko:
+cmd-db.ko:
+leds-qcom-flash.ko: qti-battery-charger.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+spi-msm-geni.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+swr_ctrl_dlkm.ko: swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+microdump_collector.ko: qcom_ramdump.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+rmnet_mem.ko:
+qcom_cpu_vendor_hooks.ko: debug_symbol.ko
+minidump.ko: debug_symbol.ko smem.ko
+qti_qmi_cdev.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+altmode-glink.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+rq_stats.ko:
+iommu-logger.ko:
+msm_geni_serial.ko: msm_gpi.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+phy-msm-ssusb-qmp.ko:
+crm-v2.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+mem-offline.ko: qcom_aoss.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+msm_kgsl.ko: msm_performance.ko qcom-pmu-lib.ko qcom_llcc_pmu.ko qcom_scmi_client.ko qcom_va_minidump.ko qcom-dcvs.ko dcvs_fp.ko qcom_rpmh.ko cmd-db.ko qcom_aoss.ko mdt_loader.ko llcc-qcom.ko socinfo.ko qcom_iommu_util.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko mem_buf_dev.ko secure_buffer.ko smem.ko qcom-scm.ko
+qcom-pmu-lib.ko: qcom_llcc_pmu.ko qcom_scmi_client.ko
+bluetooth.ko: rfkill.ko
+reboot-mode.ko:
+qcom-cpufreq-hw.ko:
+crc-itu-t.ko:
+msm_performance.ko: qcom-pmu-lib.ko qcom_llcc_pmu.ko qcom_scmi_client.ko
+qcom_glink_smem.ko: qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+cdsprm.ko:
+rpmh-regulator.ko: qcom_rpmh.ko cmd-db.ko crm-v2.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+wcd937x_slave_dlkm.ko: swr_dlkm.ko
+qcom_glink.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-scm.ko:
+qcom_smd.ko: smem.ko
+qmi_helpers.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+rfkill.ko:
+msm_dma_iommu_mapping.ko:
+qti-glink-adc.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+frpc-adsprpc.ko: pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qcom-pon.ko: reboot-mode.ko
+mdt_loader.ko: qcom-scm.ko
+qti_devfreq_cdev.ko:
+redriver.ko:
+mi_thermal.ko:
+goodix_berlin_core.ko: xiaomi_touch.ko panel_event_notifier.ko
+q6_pdr_dlkm.ko: pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_pdr_msg.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+camera.ko: leds-qti-flash.ko qcom-spmi-wled.ko qcom_va_minidump.ko qti-battery-charger.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+snd-soc-aw88395-lib.ko:
+qnoc-qos.ko:
+usb_f_ccid.ko:
+qcom-dcvs.ko: dcvs_fp.ko qcom_rpmh.ko cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti-regmap-debugfs.ko:
+refgen.ko: debug-regulator.ko proxy-consumer.ko
+rproc_qcom_common.ko: qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+stub_dlkm.ko:
+rmnet_ctl.ko: ipam.ko usb_f_gsi.ko rmnet_mem.ko gsim.ko dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko qcom_va_minidump.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko qcom_iommu_util.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qcom_logbuf_boot_log.ko: minidump.ko debug_symbol.ko smem.ko
+mem_buf.ko: mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+governor_gpubw_mon.ko:
+bcl_pmic5.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+rdbg.ko: smem.ko
+icnss2.ko: cnss_utils.ko wlan_firmware_service.ko cnss_prealloc.ko cmd-db.ko qcom_aoss.ko qcom_ramdump.ko socinfo.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+ioncompat.ko:
+governor_msm_adreno_tz.ko: qcom-scm.ko
+qcom_ice.ko: hwkm.ko qcom-scm.ko
+wsa_macro_dlkm.ko: swr_ctrl_dlkm.ko wcd_core_dlkm.ko bolero_cdc_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+debug_symbol.ko:
+heap_mem_ext_v01.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+nb7vpq904m.ko: aux-bridge.ko
+qcom_sysmon.ko: rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+cap1296.ko:
+stm_core.ko:
+bwmon.ko: qcom-dcvs.ko dcvs_fp.ko qcom_rpmh.ko cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+leds-qcom-lpg.ko:
+xiaomi_touch.ko:
+qrtr.ko:
+gsim.ko: qcom_va_minidump.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+rx_macro_dlkm.ko: swr_ctrl_dlkm.ko wcd_core_dlkm.ko bolero_cdc_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+smmu_proxy_dlkm.ko: smcinvoke_dlkm.ko si_core_module.ko qseecom_proxy.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+qcom_hwspinlock.ko:
+boot_stats.ko:
+wcd937x_dlkm.ko: mbhc_dlkm.ko fsa4480_i2c.ko wcd9xxx_dlkm.ko wcd_core_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+qpnp-lcdb-regulator.ko:
+fsa4480_i2c.ko: qti-regmap-debugfs.ko
+qcom_pd_mapper.ko: qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+extcon-usb-gpio.ko:
+i2c-msm-geni.ko: msm_gpi.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+sys_pm_vx.ko: qcom_stats.ko qcom_aoss.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+memory_dump_v2.ko: minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qseecom_proxy.ko:
+qrng_dlkm.ko:
+sg.ko:
+q6_dlkm.ko: apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+kryo_arm64_edac.ko:
+qcom_iommu_util.ko: qcom-scm.ko
+btqca.ko: bluetooth.ko rfkill.ko
+qsee_ipc_irq_bridge.ko: rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+usb_f_cdev.ko:
+qti_amoled_ecm.ko: panel_event_notifier.ko
+hci_uart.ko: btqca.ko pwrseq-core.ko btbcm.ko bluetooth.ko rfkill.ko
+panel_event_notifier.ko:
+policy_engine.ko:
+wcd938x_slave_dlkm.ko: swr_dlkm.ko
+qcom-amoled-regulator.ko: debug-regulator.ko
+usbrole.ko:
+charger-ulog-glink.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+goodix_berlin_spi.ko: goodix_berlin_core.ko xiaomi_touch.ko panel_event_notifier.ko
+qcom-spmi-temp-alarm.ko:
+smem.ko:
+btpower.ko: rfkill.ko
+qcom-hv-haptics.ko: qti-battery-charger.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+sched-wlt.ko:
+stm_ftrace.ko: stm_core.ko
+spmi-pmic-arb-debug.ko:
+tipc.ko:
+va_macro_dlkm.ko: swr_ctrl_dlkm.ko wcd_core_dlkm.ko bolero_cdc_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+apr_dlkm.ko: q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+zsmalloc.ko:
+dcvs_fp.ko: qcom_rpmh.ko cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+xiaomi_fp.ko:
+qti_pmic_glink.ko: pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+ddr_cdev.ko:
+icc-bcm-voter.ko: qcom_rpmh.ko cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+pmic-pon-log.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-vadc-common.ko:
+camcc-sc7280.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_va_minidump.ko: minidump.ko debug_symbol.ko smem.ko
+snd_event_dlkm.ko:
+qcom_logbuf_vendor_hooks.ko: minidump.ko debug_symbol.ko smem.ko
+dispcc-sc7280.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti_qmi_sensor.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+smcinvoke_dlkm.ko: si_core_module.ko qseecom_proxy.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+smp2p.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+phy-qcom-ufs.ko:
+qti_battery_debug.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+cfg80211.ko: rfkill.ko
+dcc_v2.ko: minidump.ko debug_symbol.ko smem.ko
+slim-qcom-ngd-ctrl.ko: slimbus.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti_cpufreq_cdev.ko:
+socinfo.ko: smem.ko
+bcl_soc.ko:
+stub-regulator.ko: debug-regulator.ko
+videocc-sc7280.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+aux-bridge.ko:
+pinctrl-spmi-gpio.ko:
+rtc-pm8xxx.ko:
+btbcm.ko: bluetooth.ko rfkill.ko
+qnoc-yupik.ko: qnoc-qos.ko icc-rpmh.ko icc-debug.ko icc-bcm-voter.ko qcom_rpmh.ko cmd-db.ko socinfo.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-cpufreq-hw-debug.ko:
+dwc3-msm.ko: wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti_userspace_cdev.ko:
+swr_dmic_legacy_dlkm.ko: wcd938x_dlkm.ko mbhc_dlkm.ko fsa4480_i2c.ko wcd9xxx_dlkm.ko wcd_core_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+hwkm.ko:
+qcom_pil_info.ko:
+nvmem_qfprom.ko:
+pinctrl-msm.ko: qcom-scm.ko
+machine_dlkm.ko: wcd937x_dlkm.ko wsa883x_dlkm.ko wcd938x_dlkm.ko mbhc_dlkm.ko fsa4480_i2c.ko wcd9xxx_dlkm.ko wcd_core_dlkm.ko bolero_cdc_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+cpu_voltage_cooling.ko:
+hdcp_qseecom_dlkm.ko: smcinvoke_dlkm.ko si_core_module.ko qseecom_proxy.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+qcom_scmi_vendor.ko:
+mem_buf_dev.ko: secure_buffer.ko qcom-scm.ko
+msm_drm.ko: spmi-pmic-arb.ko qcom_va_minidump.ko qcom_rpmh.ko cmd-db.ko panel_event_notifier.ko llcc-qcom.ko socinfo.ko qcom_iommu_util.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko msm_dma_iommu_mapping.ko mem_buf_dev.ko secure_buffer.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+swr_dlkm.ko:
+slimbus.ko:
+ufshcd-crypto-qti.ko: qcom_ice.ko hwkm.ko qcom-scm.ko
+usb_f_qdss.ko: dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_rpmh.ko: cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+secure_buffer.ko: qcom-scm.ko
+phy-msm-snps-hs.ko: qcom-scm.ko
+ipam.ko: usb_f_gsi.ko rmnet_mem.ko gsim.ko dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko qcom_va_minidump.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko qcom_iommu_util.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+msm_qmp.ko: qcom_aoss.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+glink_probe.ko: qcom_glink_spss.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+msm_gpi.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_scmi_client.ko:
+cnss_nl.ko:
+phy-generic.ko:
+qrtr-smd.ko: qrtr.ko
+native_dlkm.ko: q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+cqhci.ko:
+sched-walt.ko: socinfo.ko smem.ko
+swr_haptics_dlkm.ko: swr_dlkm.ko
+bt_fm_slim.ko: btpower.ko slimbus.ko rfkill.ko
+clk-rpmh.ko: qcom_rpmh.ko cmd-db.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-spmi-adc-tm5.ko: qcom-vadc-common.ko
+ufs-qcom.ko: ufshcd-crypto-qti.ko qcom_ice.ko hwkm.ko phy-qcom-ufs.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+adsp_loader_dlkm.ko: apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+debugcc-sc7280.ko: clk-dummy.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+nvmem_qcom-spmi-sdam.ko:
+sysmon_subsystem_stats.ko: smem.ko
+sps_drv.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-phy-lib.ko:
+msm_memshare.ko: heap_mem_ext_v01.ko qcom_ramdump.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+pinctrl_lpi_dlkm.ko: q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qcom-spmi-adc5.ko: qcom-vadc-common.ko
+wlan.ko: icnss2.ko cnss_utils.ko wlan_firmware_service.ko cnss_prealloc.ko cnss_nl.ko cfg80211.ko rfkill.ko cmd-db.ko qcom_aoss.ko qcom_ramdump.ko socinfo.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+qcom-spmi-wled.ko: qti-battery-charger.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qti-fixed-regulator.ko: debug-regulator.ko proxy-consumer.ko
+gdsc-regulator.ko: debug-regulator.ko proxy-consumer.ko
+qcom-i2c-pmic.ko: qti-regmap-debugfs.ko
+bolero_cdc_dlkm.ko: qti-regmap-debugfs.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+aw8697-haptic.ko:
+msm_show_resume_irq.ko:
+qcrypto-msm_dlkm.ko: qce50_dlkm.ko sps_drv.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+arm_smmu.ko: iommu-logger.ko qcom_iommu_util.ko qcom-scm.ko
+phy-qcom-emu.ko:
+rmnet_core.ko: rmnet_ctl.ko ipam.ko usb_f_gsi.ko rmnet_mem.ko gsim.ko dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko qcom_va_minidump.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko qcom_iommu_util.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+wcd938x_dlkm.ko: mbhc_dlkm.ko fsa4480_i2c.ko wcd9xxx_dlkm.ko wcd_core_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+pwrseq-core.ko:
+wcd9xxx_dlkm.ko: q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+f_fs_ipc_log.ko: qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+thermal_pause.ko:
+wlan_firmware_service.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+tx_macro_dlkm.ko: swr_ctrl_dlkm.ko wcd_core_dlkm.ko bolero_cdc_dlkm.ko qti-regmap-debugfs.ko swr_dlkm.ko q6_dlkm.ko apr_dlkm.ko q6_notifier_dlkm.ko q6_pdr_dlkm.ko snd_event_dlkm.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko pinctrl-msm.ko qcom-scm.ko
+gpucc-sc7280.ko: clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+cpucp_log.ko: qcom_scmi_client.ko
+qti-battery-charger.ko: panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+pinctrl-spmi-mpp.ko:
+qcom_stats.ko: qcom_aoss.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+focaltech_touch.ko: xiaomi_touch.ko panel_event_notifier.ko
+wcd_core_dlkm.ko: pinctrl-msm.ko qcom-scm.ko
+sched-cass.ko:
+msm_lmh_dcvs.ko:
+deferred-free-helper.ko:
+glink_pkt.ko: qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_glink_spss.ko: qcom_glink.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom-ipcc.ko:
+qseecom_dlkm.ko: qseecom_proxy.ko mem_buf_dev.ko secure_buffer.ko qcom-scm.ko
+zram.ko: zsmalloc.ko
+memlat.ko: qcom-pmu-lib.ko qcom_llcc_pmu.ko qcom_scmi_client.ko qcom-dcvs.ko dcvs_fp.ko qcom_rpmh.ko cmd-db.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+llcc-qcom.ko: socinfo.ko smem.ko
+cnss_utils.ko:
+qcom_q6v5.ko: qcom_sysmon.ko qcom_aoss.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+wcd_usbss_i2c.ko: qti-regmap-debugfs.ko
+icc-rpmh.ko: icc-debug.ko icc-bcm-voter.ko qcom_rpmh.ko cmd-db.ko socinfo.ko crm-v2.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+drm_display_helper.ko:
+ir-spi.ko:
+msm_sharedmem.ko: qcom-scm.ko
+ipanetm.ko: ipam.ko usb_f_gsi.ko rmnet_mem.ko gsim.ko dwc3-msm.ko wcd_usbss_i2c.ko redriver.ko qti-regmap-debugfs.ko qcom_va_minidump.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko qcom_iommu_util.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko clk-qcom.ko icc-clk.ko crm-v2.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+snd-soc-aw88261.ko: snd-soc-aw88395-lib.ko
+pdr_interface.ko: rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko
+qcom_llcc_pmu.ko:
+adsp_sleepmon.ko: qcom_q6v5_pas.ko qcom_pil_info.ko qcom_q6v5.ko qcom_sysmon.ko qcom_aoss.ko qcom_ramdump.ko mdt_loader.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko qcom-scm.ko
+qcom-spmi-pmic.ko: qti-regmap-debugfs.ko
+spmi-pmic-arb.ko:
+ucsi_qti_glink.ko: qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko debug_symbol.ko smem.ko

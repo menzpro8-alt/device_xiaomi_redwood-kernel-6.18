@@ -1,0 +1,20 @@
+# Soft dependencies extracted from modules themselves.
+softdep si_core_module pre: qcom-scm
+softdep q6_notifier_dlkm pre: qcom_q6v5_pas
+softdep msm_vidc pre: subsys-pil-tz
+softdep msm_kgsl pre: arm_smmu nvmem_qfprom socinfo governor_msm_adreno_tz governor_gpubw_mon governor_msm_adreno_ro
+softdep qcom_pmu_lib pre: qcom_scmi_client
+softdep rdbg pre: smp2p
+softdep qsee_ipc_irq_bridge pre: qcom_ipcc
+softdep smem pre: qcom_hwspinlock
+softdep smcinvoke_dlkm pre: si_core_module
+softdep dwc3_msm pre: phy-generic phy-msm-snps-hs phy-msm-ssusb-qmp eud
+softdep pinctrl_msm pre: qcom-pdc
+softdep machine_dlkm pre: bt_fm_slim
+softdep qcom_scmi_vendor pre: qcom_cpucp
+softdep ipam pre: subsys-pil-tz
+softdep ipam pre: qcom-arm-smmu-mod
+softdep qcom_scmi_client pre: qcom_scmi_vendor
+softdep sched_walt pre: socinfo
+softdep ufs_qcom pre: qcom-cpufreq-hw
+softdep memlat pre: qcom_scmi_client
