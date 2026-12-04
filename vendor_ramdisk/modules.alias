@@ -87,12 +87,6 @@ alias of:N*T*Cqcom,pmar2230-btn pm8941_pwrkey
 alias of:N*T*Cqcom,pmar2230-btnC* pm8941_pwrkey
 alias of:N*T*Cqcom,pm8008 qcom_pm8008
 alias of:N*T*Cqcom,pm8008C* qcom_pm8008
-alias of:N*T*Cqcom,pmic-glink-debug pmic_glink_debug
-alias of:N*T*Cqcom,pmic-glink-debugC* pmic_glink_debug
-alias of:N*T*Cqcom,spmi-glink-debug pmic_glink_debug
-alias of:N*T*Cqcom,spmi-glink-debugC* pmic_glink_debug
-alias of:N*T*Cqcom,i2c-glink-debug pmic_glink_debug
-alias of:N*T*Cqcom,i2c-glink-debugC* pmic_glink_debug
 alias of:N*T*Cqcom,qpnp-vibrator-ldo leds_qpnp_vibrator_ldo
 alias of:N*T*Cqcom,qpnp-vibrator-ldoC* leds_qpnp_vibrator_ldo
 alias of:N*T*Cqcom,ufs-phy-qmp-v4-yupik phy_qcom_ufs_qmp_v4_yupik
@@ -789,13 +783,6 @@ alias of:N*T*Cqcom,spmi-temp-alarm qcom_spmi_temp_alarm
 alias of:N*T*Cqcom,spmi-temp-alarmC* qcom_spmi_temp_alarm
 alias of:N*T*Cqcom,smem smem
 alias of:N*T*Cqcom,smemC* smem
-alias platform:spmi_pmic_arb_debug spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debug spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debugC* spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debug-v7 spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debug-v7C* spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debug-v8 spmi_pmic_arb_debug
-alias of:N*T*Cqcom,spmi-pmic-arb-debug-v8C* spmi_pmic_arb_debug
 alias of:N*T*Cqcom,msm-audio-apr apr_dlkm
 alias of:N*T*Cqcom,msm-audio-aprC* apr_dlkm
 alias of:N*T*Cxiaomi-fingerprint xiaomi_fp
@@ -811,8 +798,6 @@ alias of:N*T*Cqcom,sc7280-camcc camcc_sc7280
 alias of:N*T*Cqcom,sc7280-camccC* camcc_sc7280
 alias of:N*T*Cqcom,va-minidump qcom_va_minidump
 alias of:N*T*Cqcom,va-minidumpC* qcom_va_minidump
-alias of:N*T*Cqcom,logbuf-vendor-hooks qcom_logbuf_vendor_hooks
-alias of:N*T*Cqcom,logbuf-vendor-hooksC* qcom_logbuf_vendor_hooks
 alias of:N*T*Cqcom,sc7280-dispcc dispcc_sc7280
 alias of:N*T*Cqcom,sc7280-dispccC* dispcc_sc7280
 alias of:N*T*Cqcom,smp2p smp2p
@@ -1149,7 +1134,6 @@ alias of:N*T*Cqcom,sm8550-ufshc ufs_qcom
 alias of:N*T*Cqcom,sm8550-ufshcC* ufs_qcom
 alias of:N*T*Cqcom,adsp-loader adsp_loader_dlkm
 alias of:N*T*Cqcom,adsp-loaderC* adsp_loader_dlkm
-alias platform:debugcc-sc7280 debugcc_sc7280
 alias of:N*T*Cqcom,spmi-sdam nvmem_qcom_spmi_sdam
 alias of:N*T*Cqcom,spmi-sdamC* nvmem_qcom_spmi_sdam
 alias of:N*T*Cqcom,memshare msm_memshare
