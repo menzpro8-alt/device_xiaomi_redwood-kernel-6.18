@@ -90,7 +90,7 @@ qcom-pon.ko: reboot-mode.ko
 mdt_loader.ko: qcom-scm.ko
 qti_devfreq_cdev.ko:
 redriver.ko:
-mi_thermal.ko:
+mi_thermal.ko: panel_event_notifier.ko
 goodix_berlin_core.ko: xiaomi_touch.ko panel_event_notifier.ko
 q6_pdr_dlkm.ko: pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_pdr_msg.ko qmi_helpers.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko
 qcom_pdr_msg.ko: qmi_helpers.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko
@@ -258,7 +258,7 @@ pinctrl-spmi-mpp.ko:
 qcom_stats.ko: qcom_aoss.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko
 focaltech_touch.ko: xiaomi_touch.ko panel_event_notifier.ko
 wcd_core_dlkm.ko: pinctrl-msm.ko qcom-scm.ko
-sched-cass.ko:
+sched-cass.ko: panel_event_notifier.ko
 msm_lmh_dcvs.ko:
 deferred-free-helper.ko:
 glink_pkt.ko: qcom_glink.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko
