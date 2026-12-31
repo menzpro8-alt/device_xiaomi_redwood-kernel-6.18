@@ -15,6 +15,5 @@ softdep qcom_scmi_vendor pre: qcom_cpucp
 softdep ipam pre: subsys-pil-tz
 softdep ipam pre: qcom-arm-smmu-mod
 softdep qcom_scmi_client pre: qcom_scmi_vendor
-softdep sched_walt pre: socinfo
 softdep ufs_qcom pre: qcom-cpufreq-hw
 softdep memlat pre: qcom_scmi_client

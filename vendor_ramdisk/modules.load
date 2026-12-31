@@ -6,7 +6,7 @@ clk-rpmh.ko
 gcc-sc7280.ko
 dispcc-sc7280.ko
 gdsc-regulator.ko
-clk-scmi.ko
+scmi-clk.ko
 qcom_dma_heaps.ko
 deferred-free-helper.ko
 qcom_scmi_vendor.ko
@@ -149,6 +149,7 @@ qcom_stats.ko
 qcom_va_minidump.ko
 qfprom-sys.ko
 qmi_helpers.ko
+usb-audio-qmi-svc.ko
 qsee_ipc_irq_bridge.ko
 qti_pmic_glink.ko
 smp2p.ko
@@ -200,7 +201,6 @@ rfkill.ko
 cfg80211.ko
 bluetooth.ko
 hci_uart.ko
-rust_binder.ko
 btqca.ko
 btbcm.ko
 adsp_loader_dlkm.ko

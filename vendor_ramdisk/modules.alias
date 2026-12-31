@@ -104,6 +104,8 @@ alias of:N*T*Cqcom,cpucp-v2 qcom_cpucp
 alias of:N*T*Cqcom,cpucp-v2C* qcom_cpucp
 alias of:N*T*Cqcom,cpucp qcom_cpucp
 alias of:N*T*Cqcom,cpucpC* qcom_cpucp
+alias of:N*T*Cqcom,usb-audio-qmi-dev usb_audio_qmi_svc
+alias of:N*T*Cqcom,usb-audio-qmi-devC* usb_audio_qmi_svc
 alias of:N*T*Cqcom,msm-compress-dsp platform_dlkm
 alias of:N*T*Cqcom,msm-compress-dspC* platform_dlkm
 alias of:N*T*Cqcom,msm-dai-q6-hdmi platform_dlkm
@@ -840,6 +842,8 @@ alias of:N*T*Cqcom,pm7550ba-gpio pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm7550ba-gpioC* pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm8005-gpio pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm8005-gpioC* pinctrl_spmi_gpio
+alias of:N*T*Cqcom,pm8010-gpio pinctrl_spmi_gpio
+alias of:N*T*Cqcom,pm8010-gpioC* pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm8019-gpio pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm8019-gpioC* pinctrl_spmi_gpio
 alias of:N*T*Cqcom,pm8150-gpio pinctrl_spmi_gpio
@@ -1307,6 +1311,8 @@ alias of:N*T*Cir-spi-ledC* ir_spi
 alias spi:ir-spi-led ir_spi
 alias of:N*T*Cqcom,sharedmem-uio msm_sharedmem
 alias of:N*T*Cqcom,sharedmem-uioC* msm_sharedmem
+alias of:N*T*Cawinic,aw88261 snd_soc_aw88261
+alias of:N*T*Cawinic,aw88261C* snd_soc_aw88261
 alias i2c:aw88261 snd_soc_aw88261
 alias of:N*T*Cqcom,msm-adspsleepmon-rpmsg adsp_sleepmon
 alias of:N*T*Cqcom,msm-adspsleepmon-rpmsgC* adsp_sleepmon
