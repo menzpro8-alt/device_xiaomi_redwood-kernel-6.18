@@ -33,6 +33,7 @@ nvmem_qfprom.ko
 qcom_llcc_pmu.ko
 phy-qcom-ufs.ko
 phy-qcom-ufs-qmp-v4-yupik.ko
+bootlog.ko
 pinctrl-msm.ko
 pinctrl-yupik.ko
 qcom-dload-mode.ko
