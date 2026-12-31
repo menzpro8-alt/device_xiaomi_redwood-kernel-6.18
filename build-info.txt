@@ -1,7 +1,8 @@
 release=7.3.11-android18-Suvkernel
 suvkernel=5.0
-modules=284
-kernel_commit=49257a3eda
+modules=283
+kernel_commit=170bf6603d
 modules_commit=4723da3
 devicetrees_commit=0951212
 ksu=kowsu-c03ff3ec
+notes=debloated-daily-battery
